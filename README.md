@@ -83,14 +83,6 @@ My goal is to make programming accessible to everyone.
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aramyesil&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aramyesil&layout=compact&theme=github_dark&hide_border=true)
-
----
-
 ## 📫 Connect With Me
 
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:aramyesil@outlook.com)
